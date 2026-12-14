@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1B3FA6">
+  <meta name="description" content="Calf — Galaxy, Bekasi. Temukan pilihan dan informasi Calf.">
+  <title>Calf — Galaxy, Bekasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Calf, beranda">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span class="wordmark">Calf<span class="wordmark-line"></span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="navigation" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#pilihan">Pilihan</a>
+      <a href="#lokasi">Lokasi</a>
+      <a class="navigation-contact" href="#hubungi">Hubungi Calf <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-panel" id="beranda">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-kicker">GALAXY · BEKASI</p>
+          <h1 class="hero-logo">Calf</h1>
+          <svg class="signature-line" viewBox="0 0 360 22" role="img" aria-label="Garis merah khas Calf">
+            <path d="M5 12 C85 3 145 19 220 10 S310 5 355 11" />
+          </svg>
+          <p class="hero-subtitle">Temukan pilihan yang tepat, dengan pengalaman yang berkesan.</p>
+          <a class="hero-link" href="#pilihan">Jelajahi Calf <span>↓</span></a>
+        </div>
+        <!-- GANTI: foto di bawah ini masih contoh (stok foto umum kafe/kopi dari internet) karena
+             belum ada foto asli Calf. Setelah foto asli tersedia, simpan di folder "images/" lalu
+             ganti atribut src="..." pada <img> dengan path foto asli, misalnya "images/suasana-calf.jpg". -->
+        <div class="hero-gallery">
+          <figure class="hero-photo hero-photo-main">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=70" alt="Contoh suasana kafe — ganti dengan foto suasana Calf yang asli" loading="lazy">
+            <figcaption>Suasana Calf</figcaption>
+          </figure>
+          <figure class="hero-photo hero-photo-sub">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="Contoh menu kopi — ganti dengan foto menu Calf yang asli" loading="lazy">
+            <figcaption>Menu Calf</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="hero-index"><span>01</span><i></i><span>CALF / GALAXY</span></div>
+      <div class="hero-corner" aria-hidden="true">C.</div>
+    </section>
+
+    <section class="intro-panel" id="tentang">
+      <div class="panel-number">01 <span>/ TENTANG CALF</span></div>
+      <div class="intro-layout">
+        <h2>Nama yang<br>mudah diingat.<br><span>Pengalaman yang<br>ingin diulang.</span></h2>
+        <div class="intro-copy">
+          <div class="red-rule"></div>
+          <p class="intro-lead">Selamat datang di Calf.</p>
+          <p>Calf hadir di kawasan Galaxy, Bekasi. Kenali pilihan kami, temukan informasi yang kamu butuhkan, dan hubungi tim Calf untuk pertanyaan maupun pemesanan.</p>
+          <a class="text-link" href="#hubungi">Kenali Calf lebih dekat <b>↗</b></a>
+        </div>
+      </div>
+      <div class="intro-side-mark" aria-hidden="true">C</div>
+    </section>
+
+    <section class="catalog-panel" id="pilihan">
+      <div class="catalog-heading">
+        <div>
+          <div class="panel-number">02 <span>/ DAFTAR PILIHAN</span></div>
+          <h2>Pilihan <span>Calf.</span></h2>
+        </div>
+        <p>Jelajahi daftar pilihan berikut. Pilih kategori untuk melihat daftar yang sesuai.</p>
+      </div>
+      <div class="catalog-controls">
+        <div class="filter-list" role="group" aria-label="Filter kategori pilihan">
+          <button class="filter-button selected" data-category="semua" aria-pressed="true">Semua</button>
+          <button class="filter-button" data-category="kategori-a" aria-pressed="false">Kategori A</button>
+          <button class="filter-button" data-category="kategori-b" aria-pressed="false">Kategori B</button>
+          <button class="filter-button" data-category="paket" aria-pressed="false">Paket</button>
+        </div>
+        <span id="itemCount" class="item-count">6 pilihan</span>
+      </div>
+      <div class="price-board">
+        <div class="price-board-head"><span>NAMA PILIHAN</span><span>HARGA</span></div>
+        <div id="productList" class="product-list" aria-live="polite"></div>
+      </div>
+      <p class="sample-note">*Nama produk, kategori, deskripsi, dan harga di bagian ini masih berupa contoh sementara. Silakan sesuaikan dengan produk atau layanan resmi Calf.</p>
+    </section>
+
+    <section class="statement-panel">
+      <div class="statement-left">
+        <span class="panel-number">03 <span>/ NILAI CALF</span></span>
+        <h2>Jelas dalam pilihan.<br><span>Tegas dalam identitas.</span></h2>
+      </div>
+      <div class="statement-right">
+        <div class="value-row"><span>01</span><p>Tampilan bersih dan informasi yang mudah ditemukan.</p></div>
+        <div class="value-row"><span>02</span><p>Komunikasi langsung untuk membantu kebutuhanmu.</p></div>
+        <div class="value-row"><span>03</span><p>Berada di kawasan Galaxy, Bekasi.</p></div>
+      </div>
+      <div class="statement-stripe" aria-hidden="true"></div>
+    </section>
+
+    <section class="location-panel" id="lokasi">
+      <div class="location-heading">
+        <div class="panel-number">04 <span>/ TEMUKAN KAMI</span></div>
+        <h2>Sampai jumpa<br><span>di Calf.</span></h2>
+      </div>
+      <div class="location-content">
+        <div class="map-board">
+          <iframe id="mapFrame" title="Lokasi Calf di Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calf+Galaxy+Bekasi&output=embed"></iframe>
+        </div>
+        <div class="location-details">
+          <div class="open-indicator"><span id="statusDot"></span><strong id="openStatus">Memeriksa status...</strong></div>
+          <div class="detail-block"><span>ALAMAT</span><p id="businessAddress">Galaxy, Bekasi, Jawa Barat</p></div>
+          <div class="detail-block"><span>JAM OPERASIONAL</span><p id="businessHours">Setiap hari · 10.00–22.00 WIB (contoh)</p><small id="todayHours">Waktu Indonesia Barat</small></div>
+          <a class="map-button" id="directionsLink" href="https://www.google.com/maps/search/?api=1&query=Calf+Galaxy+Bekasi" target="_blank" rel="noopener">Petunjuk arah Google Maps <b>↗</b></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-panel" id="hubungi">
+      <div class="contact-topline"><span>CALF / GALAXY BEKASI</span><span>05 — HUBUNGI KAMI</span></div>
+      <div class="contact-main">
+        <h2>Ada yang ingin<br>kamu tanyakan?</h2>
+        <p>Hubungi Calf untuk informasi lebih lanjut atau untuk melakukan pemesanan.</p>
+        <a class="contact-button" id="whatsappButton" href="#" target="_blank" rel="noopener">Hubungi melalui WhatsApp <span>↗</span></a>
+      </div>
+      <div class="contact-bottom"><span>BERSIH. MODERN. MUDAH DIINGAT.</span><span class="contact-c">Calf</span></div>
+      <svg class="contact-line" viewBox="0 0 420 30" aria-hidden="true"><path d="M2 15 H418"/></svg>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#beranda" class="footer-logo"><span class="brand-mark" aria-hidden="true">C</span>Calf</a>
+        <p>Identitas yang sederhana.<br>Informasi yang langsung.</p>
+        <div class="footer-social">
+          <a id="footerWhatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+          <a id="socialInstagram" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <span class="footer-heading">Navigasi</span>
+        <a href="#tentang">Tentang</a>
+        <a href="#pilihan">Pilihan</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#hubungi">Hubungi</a>
+      </nav>
+      <div class="footer-contact">
+        <span class="footer-heading">Kontak</span>
+        <p id="footerAddress">Galaxy, Bekasi, Jawa Barat</p>
+        <p id="footerHours">Setiap hari · 10.00–22.00 WIB (contoh)</p>
+        <a class="footer-top-link" href="#beranda">Kembali ke atas ↑</a>
+      </div>
+    </div>
+    <div class="footer-legal"><span>© <span id="currentYear"></span> Calf. Hak cipta dilindungi.</span><span>GALAXY, BEKASI · INDONESIA</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
